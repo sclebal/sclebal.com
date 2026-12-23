@@ -1,0 +1,11 @@
+{
+  // Sitio personal de Sergio: archivos estáticos en Cloudflare Workers.
+  "name": "sclebal",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public"
+  },
+  "routes": [
+    { "pattern": "sclebal.com", "custom_domain": true }
+  ]
+}
